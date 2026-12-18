@@ -1,0 +1,29 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.blok{
+    margin-top: 20px;
+    margin-bottom: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 75%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    h1{
+        color: #1E293B;
+    }
+
+    button{
+        background-color: #1E293B;
+        border-radius: 10px;
+        border: none;
+        padding: 5px 15px;
+        color: #fff;
+    }
+
+}
