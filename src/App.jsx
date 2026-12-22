@@ -13,6 +13,10 @@ function App() {
     setUsers(newUsers);
   }
 
+  function addUser(newUser){
+    setUsers([...users , newUser])
+  }
+
 
 
   return (
@@ -27,7 +31,7 @@ function App() {
       <Table users = {users} userDelete={userDelete}/>
 
       {
-        showModal && <Modal  showModal = {setShowModal}/>
+        showModal && <Modal  showModal = {setShowModal} addUser = {addUser}/>
       }
     </>
   )
